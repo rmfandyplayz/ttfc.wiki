@@ -1,4 +1,4 @@
-This is the wiki for Trail to First Class - it's more or less for developers than anyone else. Still, feel free to look at it :D
+This is the wiki for Trail to First Class - it's more or less just the non-code documentation. Feel free to look at it :D
 
 The wiki will detail things like:
 * What scenes do what
