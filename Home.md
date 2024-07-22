@@ -4,4 +4,5 @@ The wiki will detail things like:
 * What scenes do what
 * What is [insert folder name] for
 * Why is [some thing] named like this
+
 Code documentation will be in their respective scripts. Every script should ideally be well documented.
