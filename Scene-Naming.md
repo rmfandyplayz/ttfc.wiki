@@ -1,5 +1,5 @@
 For each scene, there will be both a Phone and Tablet counterpart.
-Scenes that are for phones MUST have a "PHONE" as the first thing in the scene's name. Tablets must have a "TABLET" as the first thing in the name, just like phones.
+Scenes that are for phones MUST have a `PH` as the first thing in the scene's name. Tablets must have a `TB` as the first thing in the name, just like phones.
 
 Example:
 * You want to make a scene called "TestScene"
