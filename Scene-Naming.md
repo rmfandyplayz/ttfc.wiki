@@ -3,4 +3,4 @@ Scenes that are for phones MUST have a `PH` as the first thing in the scene's na
 
 Example:
 * You want to make a scene called "TestScene"
-  * You must have two separate scenes. One named `PHONETestScene`, the other named `TABLETTestScene`
+  * You must have two separate scenes. One named `PHTestScene`, the other named `TBTestScene`
